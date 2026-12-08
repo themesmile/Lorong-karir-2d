@@ -890,7 +890,7 @@ export function renderCareerHallFrame(
   drawDynamicCarpetLighting(ctx, width, height, state);
   drawChandeliers(ctx, width, height, state.elapsed);
 
-  // 3. Three grand upper corridors (Pengusaha, Karyawan, PNS Emas)
+  // 3. Three grand upper corridors (Pengusaha, Karyawan, PNS)
   drawCorridorArchways(ctx, width, height, state);
 
   // 4. Sort actors (3 NPCs + active visitors) back-to-front by depthZ

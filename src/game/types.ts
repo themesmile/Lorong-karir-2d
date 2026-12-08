@@ -197,7 +197,7 @@ export const CORRIDORS: Record<CorridorId, CorridorConfig> = {
   pns: {
     id: 'pns',
     name: 'Lorong PNS',
-    shortLabel: 'PNS Emas',
+    shortLabel: 'PNS',
     subtitle: 'Abdi Negara Mulia',
     laneX: 0.74,
     carpetStartX: 0.82,
@@ -210,47 +210,10 @@ export const CORRIDORS: Record<CorridorId, CorridorConfig> = {
     balloonColors: ['#F5C542', '#FFE07D', '#D49A1A', '#FFF3C4'],
     headlines: [
       'Berkah Emas! @{name} Resmi Jadi PNS!',
-      'Selamat! @{name} Masuk Lorong PNS Emas!',
+      'Selamat! @{name} Masuk Lorong PNS!',
       'Abdi Negara! @{name} Lolos Jalur Emas!',
     ],
   },
 };
 
-export const INITIAL_NPCS: NpcActor[] = [
-  {
-    id: 'npc-pengusaha',
-    corridorId: 'pengusaha',
-    name: 'Arif Pratama',
-    role: 'Mentor Pengusaha',
-    avatarUrl: '/src/assets/images/npc_pengusaha_1796694503002.jpg',
-    laneX: -1.0,
-    depthZ: 0.66,
-    suitColor: '#1C3F35',
-    accentColor: '#E5B95C',
-    bobPhase: 0,
-  },
-  {
-    id: 'npc-karyawan',
-    corridorId: 'karyawan',
-    name: 'Nadia Kusuma',
-    role: 'Direktur Karier',
-    avatarUrl: '/src/assets/images/npc_karyawan_1796694503599.jpg',
-    laneX: -0.36,
-    depthZ: 0.72,
-    suitColor: '#1B3468',
-    accentColor: '#E2E8F0',
-    bobPhase: 2.1,
-  },
-  {
-    id: 'npc-pns',
-    corridorId: 'pns',
-    name: 'Budi Prasetyo',
-    role: 'Pembina PNS Emas',
-    avatarUrl: '/src/assets/images/npc_pns_1796694504668.jpg',
-    laneX: 1.0,
-    depthZ: 0.66,
-    suitColor: '#A67C21',
-    accentColor: '#FFE58F',
-    bobPhase: 4.2,
-  },
-];
+export const INITIAL_NPCS: NpcActor[] = [];

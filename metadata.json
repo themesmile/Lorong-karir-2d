@@ -1,6 +1,6 @@
 {
   "name": "Lorong Karir Live",
-  "description": "Game interaktif 2D perspektif potret untuk TikTok Studio dengan integrasi TikTok-Live-Connector: pengunjung live melompat masuk ke 3 lorong karir megah (Pengusaha, Karyawan, dan PNS Emas).",
+  "description": "Game interaktif 2D perspektif potret untuk TikTok Studio dengan integrasi TikTok-Live-Connector: pengunjung live melompat masuk ke 3 lorong karir megah (Pengusaha, Karyawan, dan PNS).",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
