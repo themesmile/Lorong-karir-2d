@@ -7,7 +7,7 @@ import {
   spawnVisitor,
   stepSimulation,
 } from './simulation';
-import { CORRIDORS, CORRIDOR_IDS } from './types';
+import { CORRIDORS } from './types';
 
 function makeSequenceRng(values: number[]): () => number {
   let idx = 0;
@@ -89,14 +89,10 @@ test('visitor hops first before walking into single locked corridor, triggers su
   assert.match(state.banners[0].headline, /Budi Live/);
 });
 
-test('3 permanent NPCs exist and PNS corridor is styled in gold', () => {
+test('no NPC characters exist and PNS corridor is styled in gold', () => {
   const state = createInitialSimulationState();
-  assert.equal(state.npcs.length, 3);
-  assert.deepEqual(
-    state.npcs.map((n) => n.corridorId),
-    [...CORRIDOR_IDS]
-  );
+  assert.equal(state.npcs.length, 0);
   // Verify PNS primary/trim colors are golden hex hues
-  assert.equal(CORRIDORS.pns.shortLabel, 'PNS Emas');
+  assert.equal(CORRIDORS.pns.shortLabel, 'PNS');
   assert.ok(CORRIDORS.pns.primaryColor.toUpperCase().includes('E6B8'));
 });

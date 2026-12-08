@@ -48,7 +48,7 @@ export const PauseModal: React.FC<PauseModalProps> = ({
             </div>
           </div>
           <div>
-            <div className="text-[11px] text-[#FFE07D]">PNS Emas</div>
+            <div className="text-[11px] text-[#FFE07D]">PNS</div>
             <div className="font-mono-tabular text-lg font-bold text-[#FFE07D]">
               {counts.pns}
             </div>

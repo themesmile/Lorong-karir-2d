@@ -27,7 +27,7 @@ export const TitleOverlay: React.FC<TitleOverlayProps> = ({ onStart }) => {
             strokeOpacity="0.45"
             strokeWidth="1"
           />
-          {/* Three mini archway crests: Pengusaha, Karyawan, PNS Emas */}
+          {/* Three mini archway crests: Pengusaha, Karyawan, PNS */}
           <path d="M98 16 L112 4 L126 16 L140 2 L154 16 L168 4 L182 16" fill="none" stroke="#FFE07D" strokeWidth="2.2" strokeLinejoin="round" />
           <text
             x="140"
@@ -56,7 +56,7 @@ export const TitleOverlay: React.FC<TitleOverlayProps> = ({ onStart }) => {
         </svg>
 
         <p className="text-sm text-[#D6CFBE] mb-6 leading-relaxed max-w-xs">
-          Penonton Live melompat masuk ke salah satu lorong karir mewah: Pengusaha, Karyawan, atau PNS Emas.
+          Penonton Live melompat masuk ke salah satu lorong karir mewah: Pengusaha, Karyawan, atau PNS.
         </p>
 
         <button
